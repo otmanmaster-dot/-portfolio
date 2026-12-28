@@ -121,8 +121,3 @@ $("form").addEventListener("submit", async ev => {
 
 }
 
-if (boxes.length) load().catch(e => {
-  $("note").textContent = e.message === "local" ? "يظهر المحتوى بعد نشر الموقع على GitHub Pages." : "تعذر تحميل المحتوى. تأكد أن المستودع عام، أو أعد المحاولة بعد ساعة.";
-  $("note").hidden = false;
-  for (const {ul} of boxes) ul.replaceChildren();
-});
